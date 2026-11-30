@@ -1,0 +1,110 @@
+
+/* Estilo geral do site */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #49352c;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #b9e3f5;
+    text-align: center;
+    padding: 25px;
+}
+
+header img {
+    width: 150px;
+    height: auto;
+}
+
+header h1 {
+    color: #76513b;
+    margin: 10px;
+}
+
+header p {
+    color: #55443b;
+    margin-bottom: 20px;
+}
+
+/* Menu de navegação */
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #e88ca9;
+    padding: 12px 18px;
+    margin: 5px;
+    border-radius: 20px;
+}
+
+/* Efeito ao passar o mouse */
+nav a:hover {
+    background-color: #76513b;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+section h2 {
+    color: #e88ca9;
+    margin-bottom: 15px;
+}
+
+section p {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+section a {
+    display: inline-block;
+    background-color: #e88ca9;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #b9e3f5;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Adaptação para celulares */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 8px auto;
+        max-width: 200px;
+    }
+
+    main {
+        padding: 10px;
+    }
+}
